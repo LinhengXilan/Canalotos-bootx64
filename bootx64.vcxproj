@@ -57,6 +57,7 @@
     <LibraryPath />
     <LibraryWPath />
     <GenerateManifest>false</GenerateManifest>
+    <TargetExt>.efi</TargetExt>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
     <OutDir>$(SolutionDir)Binary\$(Configuration)\EFI\Boot\</OutDir>
@@ -68,6 +69,7 @@
     <LibraryPath />
     <LibraryWPath />
     <GenerateManifest>false</GenerateManifest>
+    <TargetExt>.efi</TargetExt>
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <ClCompile>
